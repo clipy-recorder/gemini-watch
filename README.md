@@ -35,6 +35,13 @@ reads to answer.
 AREC is the open format that makes a recording readable by AI agents. The spec
 is public domain (CC0); read it at [arecformat.org](https://arecformat.org).
 
+## Learn more
+
+- [Can Gemini watch videos?](https://clipy.online/learn/can-gemini-watch-videos) What Gemini takes on its own, and
+  when this helps.
+- [Let your AI agents watch videos](https://clipy.online/ai-watch-videos): the same thing for Claude Code, Codex and
+  Cursor.
+
 ## Privacy
 
 No Clipy account and no login. YouTube captions and Loom transcripts are
